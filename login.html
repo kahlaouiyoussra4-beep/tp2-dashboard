@@ -3,20 +3,26 @@
 <head>
      <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="style.css" rel="stylesheet">
-    <!-- <link rel="icon" type="image/png" href="favicon.png"> -->
-    <script src="" defer></script>
+    <link href="css/style.css" rel="stylesheet">
+    <script src="validation.js" defer></script>
     <title>TP2</title>
 </head>
 <body>
-    <form action="#" id="connexion" novalidate>
-        <label for="email">E-mail: </label>
-        <input type="email" name="email" id="email" autocomplete="email" required>
-        <label for="psw">Password: </label>
-        <input type="password" name="psw" id="psw" autocomplete="current-password">
+    <div class="container">
+    <form action="#" id="connexion">
+        <h2>Connexion</h2>
+        <div>
+            <label for="email">E-mail: </label>
+            <input type="email" name="email" id="email" autocomplete="email" required pattern="[a-z A-Z 0-9 . _ %+-]+@[a-z A-Z]{2,}">
+        </div>
+        <div>
+            <label for="psw">Password: </label>
+            <input type="password" name="psw" id="psw" autocomplete="current-password">
+        </div>
         <small class="erreur" id="err-email"></small>
-        <button><a href="/register.html"></a>Se connecter</button></a></button>
+        <a href="\dashboard.html"><button>Se connecter</button></a>
+        <a href="register.html">crée un compte</a>
     </form>
-    
+</div>
 </body>
 </html>
