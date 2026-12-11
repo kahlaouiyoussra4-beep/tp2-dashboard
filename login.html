@@ -1,28 +1,41 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-     <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="css/style.css" rel="stylesheet">
-    <script src="validation.js" defer></script>
-    <title>TP2</title>
+    <title>Connexion - tp2</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/validation.js" defer></script>
 </head>
-<body>
-    <div class="container">
-    <form action="#" id="connexion">
-        <h2>Connexion</h2>
-        <div>
-            <label for="email">E-mail: </label>
-            <input type="email" name="email" id="email" autocomplete="email" required pattern="[a-z A-Z 0-9 . _ %+-]+@[a-z A-Z]{2,}">
-        </div>
-        <div>
-            <label for="psw">Password: </label>
-            <input type="password" name="psw" id="psw" autocomplete="current-password">
-        </div>
-        <small class="erreur" id="err-email"></small>
-        <a href="\dashboard.html"><button>Se connecter</button></a>
-        <a href="register.html">crée un compte</a>
-    </form>
-</div>
+<body class="page-auth">
+    <main class="auth">
+        <section class="auth__card">
+    
+            <p>Connectez-vous à votre espace étudiant</p>
+
+            <form id="connexion" novalidate>
+                <div class="form__group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+                    <small class="erreur" id="err-email"></small>
+                </div>
+
+                <div class="form__group">
+                    <label for="motdepasse">Mot de passe</label>
+                    <input type="password" id="motdepasse"
+                           name="motdepasse" required>
+                    <small class="erreur" id="err-motdepasse"></small>
+                </div>
+
+                <button type="submit">Se connecter</button>
+            </form>
+
+            <p>Pas encore de compte ?
+                <a href="register.html">S'inscrire</a>
+            </p>
+        </section>
+    </main>
 </body>
 </html>

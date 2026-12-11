@@ -1,34 +1,55 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/style.css" />
-        <script src="validation.js" defer></script>
-    <title>Registre</title>
-  </head>
-  <body>
-    <div class="container">
-      <form id="form">
-        <h2>Register With Us</h2>
-        <div>
-          <label for="username">Username</label>
-          <input type="text" id="username" placeholder="Enter username" />
-          <small>Error message</small>
-        </div>
-        <div>
-          <label for="email">Email</label>
-          <input type="text" id="email" placeholder="Enter email" />
-          <small>Error message</small>
-        </div>
-        <div>
-          <label for="password">Password</label>
-          <input type="password" id="password" placeholder="Enter password" />
-          <small>Error message</small>
-        </div>
-        <button type="submit">Submit</button>
-      </form>
-    </div>
 
-  </body>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - tp2</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/validation.js" defer></script>
+</head>
+<body class="page-auth">
+    <main class="auth">
+        <section class="auth__card">
+            <h1>Créer un compte</h1>
+            <p>Inscrivez-vous à votre espace étudiant</p>
+
+            <form id="inscription" novalidate>
+                <div class="form__group">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom"
+                           autocomplete="name" required>
+                    <small class="erreur" id="err-nom"></small>
+                </div>
+
+                <div class="form__group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+                    <small class="erreur" id="err-email"></small>
+                </div>
+
+                <div class="form__group">
+                    <label for="motdepasse">Mot de passe</label>
+                    <input type="password" id="motdepasse"
+                           name="motdepasse" minlength="8" required>
+                    <small class="erreur" id="err-motdepasse"></small>
+                </div>
+
+                <div class="form__group">
+                    <label for="confirmation">Confirmer le mot de passe</label>
+                    <input type="password" id="confirmation"
+                           name="confirmation" required>
+                    <small class="erreur" id="err-confirmation"></small>
+                </div>
+
+                <button type="submit">S'inscrire</button>
+            </form>
+
+            <p>Déjà inscrit ?
+                <a href="login.html">Se connecter</a>
+            </p>
+        </section>
+    </main>
+</body>
 </html>

@@ -1,11 +1,116 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard</title>
+    <title>Dashboard - tp2</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="js/dashboard.js" defer></script>
 </head>
 <body>
-    <h1>Dashboard</h1>
+    <div class="dashboard">
+
+        <header class="header">
+            <h1>CampusTrack</h1>
+            <a href="login.html">Déconnexion</a>
+        </header>
+
+        <nav class="sidebar">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#statistiques">Statistiques</a>
+            <a href="#inscriptions">Inscriptions</a>
+        </nav>
+
+        <main class="main">
+            <h2>Tableau de bord</h2>
+            <p>Suivi des étudiants - Année 2026/2027</p>
+
+            <section class="stats" id="statistiques">
+                <article class="card">
+                    <h3>Étudiants</h3>
+                    <p>124</p>
+                </article>
+
+                <article class="card">
+                    <h3>Présence</h3>
+                    <p>92 %</p>
+                </article>
+
+                <article class="card">
+                    <h3>Moyenne</h3>
+                    <p>13,4</p>
+                </article>
+
+                <article class="card">
+                    <h3>TP rendus</h3>
+                    <p>87 %</p>
+                </article>
+            </section>
+
+            <section class="graphiques">
+                <article class="card">
+                    <h3>Inscriptions par mois</h3>
+                    <div class="graphique">
+                        <canvas id="graph-inscriptions"></canvas>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Répartition par filière</h3>
+                    <div class="graphique">
+                        <canvas id="graph-filieres"></canvas>
+                    </div>
+                </article>
+            </section>
+
+            <section class="card table-card" id="inscriptions">
+                <h3>Dernières inscriptions</h3>
+
+                <div class="table-container">
+                    <table>
+                        <caption>Les cinq dernières inscriptions</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Nom</th>
+                                <th scope="col">Filière</th>
+                                <th scope="col">Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Salma Bennani</td>
+                                <td>Développement Digital</td>
+                                <td>06/12/2026</td>
+                            </tr>
+                            <tr>
+                                <td>Yassine Amrani</td>
+                                <td>Réseaux</td>
+                                <td>05/12/2026</td>
+                            </tr>
+                            <tr>
+                                <td>Imane El Idrissi</td>
+                                <td>Développement Digital</td>
+                                <td>04/12/2026</td>
+                            </tr>
+                            <tr>
+                                <td>Omar Lahlou</td>
+                                <td>Gestion</td>
+                                <td>03/12/2026</td>
+                            </tr>
+                            <tr>
+                                <td>Nour Chraibi</td>
+                                <td>Analytique des données</td>
+                                <td>02/12/2026</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+    </div>
 </body>
 </html>
